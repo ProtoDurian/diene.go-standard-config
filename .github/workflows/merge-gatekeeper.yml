@@ -1,5 +1,3 @@
-# ### workspace-merge-gatekeeper
-# #### source: workspace
 name: Merge Gatekeeper
 
 on:
@@ -10,6 +8,7 @@ on:
 jobs:
   merge-gatekeeper:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     permissions:
       checks: read
       statuses: read
