@@ -6,13 +6,14 @@ on:
 jobs:
   vulnerability:
     name: Go Vulnerability
-    runs-on:
-      - nscloud-ubuntu-22.04-amd64-4x8-with-cache
-      - nscloud-cache-size-50gb
-      - nscloud-cache-tag-nix-store-cache-linux-amd64
+    runs-on: ubuntu-26.04
     timeout-minutes: 20
     steps:
       - uses: AtomiCloud/actions.setup-nix@v4
+        with:
+          namespacelabs: 'false'
       - uses: AtomiCloud/actions.cache-go@v2
+        with:
+          namespacelabs: 'false'
       - name: Run govulncheck
         run: nix develop .#ci -c ./scripts/ci/vuln.sh
