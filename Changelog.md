@@ -1,3 +1,13 @@
+## [1.0.1](https://github.com/ProtoDurian/diene.go-standard-config/compare/v1.0.0...v1.0.1) (2026-12-26)
+
+### 🔼 Dependency Upstreams 🔼
+
+- **patch:** raise otel, compress, crypto and go-archive to safe versions ([b2915b4](https://github.com/ProtoDurian/diene.go-standard-config/commit/b2915b44cfcdd67bb1ae2346acd717091fe527b9))
+
+### 🐛 Bug Fixes 🐛
+
+- the storage helper uses the pgsty/minio image ([a9f5c3f](https://github.com/ProtoDurian/diene.go-standard-config/commit/a9f5c3fda0dfba814c2f574fe602ed0d68a96393))
+
 ## 1.0.0 (2026-07-26)
 
 
